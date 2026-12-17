@@ -1,0 +1,25 @@
+# Результаты сборки
+x64/
+Win32/
+[Dd]ebug/
+[Rr]elease/
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.lastbuildstate
+*.log
+
+# Visual Studio
+.vs/
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+ipch/
